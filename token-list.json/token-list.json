@@ -1,0 +1,20 @@
+{
+  "name": "ERLINE Token List",
+  "logoURI": "https://raw.githubusercontent.com/Rline232/udft--token-list/main/ERLINE.PNG",
+  "keywords": ["ERLINE", "RLINE", "TRON", "TRC20"],
+  "tokens": [
+    {
+      "chainId": 728126428,
+      "address": "TUe932tHHZpgTCfP1aKnULu3Gj2otFtiPs",
+      "name": "USDT",
+      "symbol": "USDT",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/Rline232/udft--token-list/main/ERLINE.PNG"
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
